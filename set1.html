@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<script>
+
+
+
+
+         function hello(){
+            console.log("Hello, Javascript!.");
+         }
+         hello();
+
+         function addNum(a,b){
+            return a + b;
+           
+         }
+        console.log(`\n Result of a + b: ${addNum(8,12)}`);
+
+    
+        function introduce(age,name="Anonymous"){
+            return(`My name is ${name} and I am ${age} years old`);
+        }
+
+        console.log(introduce(18,"Bruce"))
+        console.log(introduce(69,"AJ Mautganon"))
+        console.log(introduce(96,"Karl"))
+        console.log(introduce(18,))
+
+    let num1;
+        function square(num){
+            return Math.sqrt(num);
+        }
+    const sqrtRes = square(5);
+        console.log(sqrtRes);
+
+    let num2;
+        function isEven(num2){
+            if(num2 %2==0){
+                return true
+            }else{
+                return false
+            }
+        }
+
+    console.log(`REsult of 10: ${isEven(10)}`);
+    console.log(`REsult of 13: ${isEven(13)}`);
+
+    function multiply(num1,num2){
+        return num1 * num2;
+    }
+    console.log(`Product of num1 and num2: ${multiply(5,5)}`);
+    
+    function calculateTotal(price,Quantity){
+        let tax = price * 0.10;
+
+         return (price + tax) * Quantity;
+    }
+
+    console.log(`Total price: ${calculateTotal(15,4)}`);
+
+    const course ="Javascript Basic";
+
+    function printCourse(){
+        console.log(`Global variable: ${course}`)
+
+        let topic = "Functions"
+
+        console.log(`Local Variable: ${topic}`)
+    }
+
+    printCourse();
+
+    
+    function hoist(value){
+        console.log(`Value: ${value}`)
+        value = 20;
+        console.log(`Value: ${value}`)
+    }
+
+    hoist();
+    
+</script>
